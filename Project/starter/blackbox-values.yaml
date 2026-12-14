@@ -29,7 +29,7 @@ automountServiceAccountToken: false
 ## extraEnv:
 ##   HTTP_PROXY: "http://superproxy.com:3128"
 ##   NO_PROXY: "localhost,127.0.0.1"
-extraEnv: {}
+extraEnv: []
 
 ## Additional blackbox-exporter container environment variables for secret
 ## extraEnvFromSecret:
